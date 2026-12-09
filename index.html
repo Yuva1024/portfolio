@@ -1,378 +1,243 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yuvaraj  - Game Developer & AI Agent Developer</title>
-    <meta name="description" content="Professional portfolio of Yuvaraj S - Game Developer, AI Agent Developer, and Final-year CSE student specializing in AI & Machine Learning.">
-    <link rel="stylesheet" href="styles.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yuvaraj S | Software Developer</title>
+  <meta name="description" content="Yuvaraj S, 2026 CSE (AI & ML) graduate from Trichy. Full-stack web apps, ML tools, and the C++ Hunter AI in Yo! ShotGunn.">
+  <meta property="og:title" content="Yuvaraj S | Software Developer">
+  <meta property="og:description" content="Full-stack web apps, ML tools, and the C++ Hunter AI in Yo! ShotGunn.">
+  <meta property="og:image" content="assets/game/hero-mansion-sm.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body class="theme-dark">
-    <!-- Particle Background -->
-    <div id="particles" class="particles"></div>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
 
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="nav-content">
-                <!-- Brand -->
-                <div class="nav-brand">
-                    <button id="brand-logo" class="brand-button" data-testid="brand-logo">Yuvaraj
-                    </button>
-                </div>
-                
-                <!-- Navigation Links -->
-                <div class="nav-links desktop-nav">
-                    <button class="nav-link" data-href="#about" data-testid="nav-about">About</button>
-                    <button class="nav-link" data-href="#skills" data-testid="nav-skills">Skills</button>
-                    <button class="nav-link" data-href="#projects" data-testid="nav-projects">Projects</button>
-                    <button class="nav-link" data-href="#contact" data-testid="nav-contact">Contact</button>
-                </div>
+  <header class="site-head">
+    <div class="wrap head-row">
+      <a class="brand" href="#top" aria-label="Yuvaraj S, back to top">Yuvaraj&nbsp;S</a>
+      <nav aria-label="Sections">
+        <ul class="nav">
+          <li><a href="#game">Yo! ShotGunn</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-small" href="https://drive.google.com/file/d/1OmcBULAZeY0DbP1-8Fg4tzBTgpChyWsp/view?usp=sharing" target="_blank" rel="noopener">Resume</a>
+    </div>
+  </header>
 
-                <div class="nav-actions">
-                    <!-- Download Resume Button -->
-                    <a href="Yuvaraj_Res.pdf" download="Yuvaraj_S_Resume.pdf" class="resume-btn desktop-nav" data-testid="download-resume">
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v12m0 0l-5-5m5 5l5-5M5 20h14" />
-                        </svg>
-                        <span>Resume</span>
-                    </a>
-
-                    <!-- Theme Toggle -->
-                    <button id="theme-toggle" class="theme-toggle" data-testid="theme-toggle">
-                        <svg id="sun-icon" class="theme-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path>
-                        </svg>
-                        <svg id="moon-icon" class="theme-icon hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
-                        </svg>
-                    </button>
-
-                    <!-- Mobile Menu Button -->
-                    <button id="mobile-menu-toggle" class="mobile-menu-btn mobile-nav" data-testid="mobile-menu-toggle">
-                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
-                        </svg>
-                    </button>
-                </div>
-            </div>
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1 class="name">Yuvaraj S</h1>
+          <p class="lead">I build full-stack web apps and machine-learning tools, and I wrote the AI that hunts players in <a href="#game">Yo!&nbsp;ShotGunn</a>, a game from the studio I co&#8209;founded.</p>
+          <p class="sub">2026 B.E. CSE (AI &amp; ML) graduate from Trichy, Tamil Nadu. Looking for software developer roles and happy to relocate.</p>
+          <div class="actions">
+            <a class="btn" href="https://drive.google.com/file/d/1OmcBULAZeY0DbP1-8Fg4tzBTgpChyWsp/view?usp=sharing" target="_blank" rel="noopener">View resume</a>
+            <a class="btn btn-ghost" href="https://github.com/Yuva1024" target="_blank" rel="noopener">GitHub profile</a>
+          </div>
         </div>
-
-        <!-- Mobile Menu -->
-        <div id="mobile-menu" class="mobile-menu">
-            <div class="mobile-menu-content">
-                <button class="mobile-nav-link" data-href="#about" data-testid="mobile-nav-about">About</button>
-                <button class="mobile-nav-link" data-href="#skills" data-testid="mobile-nav-skills">Skills</button>
-                <button class="mobile-nav-link" data-href="#projects" data-testid="mobile-nav-projects">Projects</button>
-                <button class="mobile-nav-link" data-href="#contact" data-testid="mobile-nav-contact">Contact</button>
-                <a href="resume.pdf" download="Yuvaraj_S_Resume.pdf" class="mobile-resume-link" data-testid="mobile-download-resume">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v12m0 0l-5-5m5 5l5-5M5 20h14" />
-                    </svg>
-                    <span>Download Resume</span>
-                </a>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section class="hero-section grid-bg">
-        <div class="hero-content">
-            <h1 class="hero-title">
-                Hi, I'm <span class="hero-name" data-testid="name-highlight">Yuvaraj</span>
-            </h1>
-            <p class="hero-subtitle" data-testid="hero-subtitle">
-                AI Agent Developer |  Game Developer  | Final-year CSE (AI & ML) Student
-            </p>
-            <button id="view-work-btn" class="btn-gaming" data-testid="view-work-button">
-                View My Work
-            </button>
-        </div>
+      </div>
     </section>
 
-    <!-- Project Media Gallery Section will be moved below -->
+    <!-- Game -->
+    <section class="game" id="game" aria-labelledby="game-h">
+      <div class="game-banner">
+        <img src="assets/game/hero-mansion.webp" srcset="assets/game/hero-mansion-sm.webp 1100w, assets/game/hero-mansion.webp 2400w" sizes="100vw" alt="The mansion map from Yo! ShotGunn at night" width="2400" height="1250">
+        <img class="game-logo" src="assets/game/logo-game-700.webp" alt="Yo! ShotGunn" width="700" height="298">
+      </div>
 
-    <!-- About Section -->
-    <section id="about" class="about-section">
-        <div class="section-container">
-            <h2 class="section-title" data-testid="about-title">About Me</h2>
-            <div class="about-content neon-border">
-                <p class="about-text" data-testid="about-description">
-                    I’m a final-year CSE (AI & ML) student, an aspiring game developer, and an AI enthusiast who learns best by building. My interests lie in developing immersive games and exploring how AI can make technology feel more human through intelligent agents that learn, adapt, and interact meaningfully.
-<br>
-<br>
-I’m driven by creativity and problem-solving, continuously strengthening my technical expertise in both game development and AI/ML while learning to design and build AI agents that can push the boundaries of interactive experiences.
-                </p>
-            </div>
+      <div class="wrap game-body">
+        <div class="game-intro">
+          <h2 id="game-h">Yo! ShotGunn</h2>
+          <p>A 1&ndash;5 player party game. Up to four survivors solve puzzles, steal a key and escape, while one Hunter with a shotgun tries to stop them. You can play online against friends or alone against the AI Hunter. It&rsquo;s made in Unreal Engine 5 by <b>W&nbsp;ONES</b>, the independent studio I co-founded, and is in playtest on Steam.</p>
+          <a class="btn" href="https://store.steampowered.com/app/5440690/Yo_ShotGunn/" target="_blank" rel="noopener">View on Steam</a>
         </div>
+
+        <dl class="roles">
+          <div>
+            <dt>Game AI programmer</dt>
+            <dd>Wrote the single-player Hunter in C++ as a state machine: patrol, search, chase, guard, stunned, lift-riding and rush. It uses NavMesh pathfinding, sight and hearing checks, and Easy, Normal and Hard presets.</dd>
+          </div>
+          <div>
+            <dt>Level designer</dt>
+            <dd>Laid out maps around three kinds of puzzle (physical, number-pad and Hunter puzzles), with chase loops and escape routes that keep both sides busy.</dd>
+          </div>
+          <div>
+            <dt>VFX artist</dt>
+            <dd>Built about 20 Niagara effects, including shotgun blasts, bullet trails, breaking glass, stun stars, footstep dust and snow.</dd>
+          </div>
+          <div>
+            <dt>Co-founder</dt>
+            <dd>Started W&nbsp;ONES with a small team and took the game from prototype to a Steam playtest.</dd>
+          </div>
+        </dl>
+
+        <div class="clips">
+          <figure>
+            <video controls preload="none" poster="assets/game/slip.webp" width="640" height="360">
+              <source src="assets/game/slip.mp4" type="video/mp4">
+            </video>
+            <figcaption>A thrown hazard trips the Hunter, and the AI drops into its stunned state.</figcaption>
+          </figure>
+          <figure>
+            <video controls preload="none" poster="assets/game/steal.webp" width="640" height="360">
+              <source src="assets/game/steal.mp4" type="video/mp4">
+            </video>
+            <figcaption>Survivors stun the Hunter and take the key.</figcaption>
+          </figure>
+        </div>
+
+        <ul class="shots" aria-label="Screenshots">
+          <li><a href="assets/game/shot-01.webp"><img src="assets/game/shot-01-sm.webp" alt="The Hunter in the mansion living room" loading="lazy" width="640" height="360"></a></li>
+          <li><a href="assets/game/shot-05.webp"><img src="assets/game/shot-05-sm.webp" alt="The Hunter resting on a sofa" loading="lazy" width="640" height="360"></a></li>
+          <li><a href="assets/game/shot-12.webp"><img src="assets/game/shot-12-sm.webp" alt="A survivor glowing green in the dining room" loading="lazy" width="640" height="360"></a></li>
+          <li><a href="assets/game/shot-15.webp"><img src="assets/game/shot-15-sm.webp" alt="A survivor by the mansion doors" loading="lazy" width="640" height="360"></a></li>
+          <li><a href="assets/game/shot-21.webp"><img src="assets/game/shot-21-sm.webp" alt="The number-pad puzzle" loading="lazy" width="640" height="360"></a></li>
+          <li><a href="assets/game/shot-24.webp"><img src="assets/game/shot-24-sm.webp" alt="A survivor at the escape gate" loading="lazy" width="640" height="360"></a></li>
+        </ul>
+      </div>
     </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="skills-section">
-        <div class="section-container">
-            <h2 class="section-title" data-testid="skills-title">Skills</h2>
-            <div class="skills-grid">
-                <div class="skill-tile neon-border" data-testid="skill-tile-python">
-                    <div class="skill-icon" data-testid="skill-icon-0">🐍</div>
-                    <h3 class="skill-name" data-testid="skill-name-0">Python</h3>
-                    <p class="skill-description" data-testid="skill-description-0">Core Language</p>
-                </div>
-                <div class="skill-tile neon-border" data-testid="skill-tile-machine-learning">
-                    <div class="skill-icon" data-testid="skill-icon-1">🤖</div>
-                    <h3 class="skill-name" data-testid="skill-name-1">Machine Learning</h3>
-                    <p class="skill-description" data-testid="skill-description-1">AI/ML Models</p>
-                </div>
-                <div class="skill-tile neon-border" data-testid="skill-tile-deep-learning">
-                    <div class="skill-icon" data-testid="skill-icon-2">🧠</div>
-                    <h3 class="skill-name" data-testid="skill-name-2">Deep Learning</h3>
-                    <p class="skill-description" data-testid="skill-description-2">Neural Networks</p>
-                </div>
-                <div class="skill-tile neon-border" data-testid="skill-tile-game-development">
-                    <div class="skill-icon" data-testid="skill-icon-3">🎮</div>
-                    <h3 class="skill-name" data-testid="skill-name-3">Game Development</h3>
-                    <p class="skill-description" data-testid="skill-description-3">Unreal Engine 5</p>
-                </div>
-                <div class="skill-tile neon-border" data-testid="skill-tile-nlp">
-                    <div class="skill-icon" data-testid="skill-icon-4">💬</div>
-                    <h3 class="skill-name" data-testid="skill-name-4">NLP</h3>
-                    <p class="skill-description" data-testid="skill-description-4">Language Processing</p>
-                </div>
-                <div class="skill-tile neon-border" data-testid="skill-tile-ai-agents">
-                    <div class="skill-icon" data-testid="skill-icon-5">🤵</div>
-                    <h3 class="skill-name" data-testid="skill-name-5">AI Agents</h3>
-                    <p class="skill-description" data-testid="skill-description-5">Intelligent Systems</p>
-                </div>
-                <div class="skill-tile neon-border" data-testid="skill-tile-data-analysis">
-                    <div class="skill-icon" data-testid="skill-icon-6">📊</div>
-                    <h3 class="skill-name" data-testid="skill-name-6">Data Analysis</h3>
-                    <p class="skill-description" data-testid="skill-description-6">Insights & Patterns</p>
-                </div>
-                <div class="skill-tile neon-border" data-testid="skill-tile-problem-solving">
-                    <div class="skill-icon" data-testid="skill-icon-7">🧩</div>
-                    <h3 class="skill-name" data-testid="skill-name-7">Problem Solving</h3>
-                    <p class="skill-description" data-testid="skill-description-7">Analytical Thinking</p>
-                </div>
-            </div>
+    <!-- Projects -->
+    <section class="projects wrap" id="projects" aria-labelledby="projects-h">
+      <h2 id="projects-h">Software projects</h2>
+
+      <article class="proj proj-main">
+        <div class="proj-head">
+          <h3>ProjectFlow</h3>
+          <p class="proj-what">Project management and creative collaboration for dev, design and 3D teams</p>
         </div>
+        <div class="proj-body">
+          <ul>
+            <li>Multi-tenant workspaces with Kanban boards, an infinite-canvas whiteboard, a shared asset library and an in-browser 3D model viewer (.glb, .gltf, .obj, .fbx).</li>
+            <li>Files on Cloudflare R2 are stored once per workspace using SHA-256 hashes, with reference counting so deleting one copy never breaks another.</li>
+            <li>Gigabyte-sized files stream straight from storage to an external API in chunks, without touching the server&rsquo;s disk.</li>
+            <li>JWT login, Admin and Member roles, Zod validation, Helmet, a CORS allowlist and rate limiting.</li>
+          </ul>
+          <p class="stack">Next.js, React, TypeScript, Node.js, Express, Prisma, PostgreSQL, Cloudflare R2, Three.js</p>
+          <p class="links"><a href="https://github.com/Yuva1024/Project-flow" target="_blank" rel="noopener">Code on GitHub</a></p>
+        </div>
+      </article>
+
+      <article class="proj">
+        <div class="proj-head">
+          <h3>TNEA College Predictor</h3>
+          <p class="proj-what">College recommendations and a chatbot for Tamil Nadu engineering admissions</p>
+        </div>
+        <div class="proj-body">
+          <ul>
+            <li>An ensemble ML model plus rule-based ranking recommends colleges from a student&rsquo;s rank, cutoff, category, branch and district.</li>
+            <li>A Gemini chatbot answers fee and placement questions from scraped college data, remembers the conversation and matches misspelled college names.</li>
+          </ul>
+          <p class="stack">Python, Flask, scikit-learn, LangChain, Gemini API, SQLAlchemy, BeautifulSoup, RapidFuzz</p>
+          <p class="links"><a href="https://github.com/Yuva1024/AI-Driven-College-Recommendation-and-Enquiry-system" target="_blank" rel="noopener">Code on GitHub</a></p>
+        </div>
+      </article>
+
+      <article class="proj">
+        <div class="proj-head">
+          <h3>Recruitment System</h3>
+          <p class="proj-what">Hiring platform for recruiters, candidates and admins</p>
+        </div>
+        <div class="proj-body">
+          <ul>
+            <li>Separate views and permissions for each role, with session login through Passport.js and Zod-validated forms.</li>
+            <li>Job postings, application tracking, interview scheduling, an analytics dashboard and an activity log.</li>
+          </ul>
+          <p class="stack">React, TypeScript, Node.js, Express, PostgreSQL, Drizzle ORM, TanStack Query</p>
+          <p class="links"><a href="https://github.com/Yuva1024/Recruitment_System" target="_blank" rel="noopener">Code on GitHub</a></p>
+        </div>
+      </article>
+
+      <article class="proj">
+        <div class="proj-head">
+          <h3>ECG Arrhythmia Detection on the Edge</h3>
+          <p class="proj-what">A heartbeat classifier small enough to run on a device</p>
+        </div>
+        <div class="proj-body">
+          <ul>
+            <li>Trained a neural network to classify ECG heartbeats, converted it to TensorFlow Lite with INT8 quantization, and compared size and speed against the full model.</li>
+          </ul>
+          <p class="stack">Python, TensorFlow, TensorFlow Lite</p>
+          <p class="links"><a href="https://github.com/Yuva1024/Edge-Optimized-ECG-Arrhythmia-Detection-using-TensorFlow-Lite-and-Quantization" target="_blank" rel="noopener">Code on GitHub</a></p>
+        </div>
+      </article>
+
+      <article class="proj">
+        <div class="proj-head">
+          <h3>Speech Emotion Recognition</h3>
+          <p class="proj-what">Detects eight emotions from a voice clip</p>
+        </div>
+        <div class="proj-body">
+          <ul>
+            <li>A CNN trained on RAVDESS audio using MFCC features, with a Streamlit app that shows confidence, the waveform and the MFCCs.</li>
+          </ul>
+          <p class="stack">Python, TensorFlow, Keras, librosa, Streamlit</p>
+          <p class="links"><a href="https://github.com/Yuva1024/Emotion-Recognition-using-speech" target="_blank" rel="noopener">Code on GitHub</a></p>
+        </div>
+      </article>
     </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="projects-section">
-        <div class="section-container">
-            <h2 class="section-title" data-testid="projects-title">Featured Projects</h2>
-            <div class="projects-grid">
-                <div class="project-card" data-testid="project-card-0">
-                    <div class="project-image">
-
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">Emotion Recognition Using Speech</h3>
-                        <p class="project-description">AI model that classifies emotions (happy, sad, angry, etc.) from speech using deep learning and audio feature extraction.</p>
-                        <div class="project-tech">
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">TensorFlow</span>
-                            <span class="tech-tag">Signal Processing</span>
-                            <span class="tech-tag">Deep Learning</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/Yuva1024/Emotion-Recognition-using-speech" class="project-link" target="_blank" rel="noopener noreferrer">View Code</a>
-                            
-                        </div>
-                    </div>
-                </div>
-                <div class="project-card" data-testid="project-card-1">
-                    <div class="project-image">
-
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">AI Recruitment System</h3>
-                        <p class="project-description">A Flask-based recruitment platform with role-based authentication, job postings, resume uploads, and application tracking.</p>
-                        <div class="project-tech">
-                            <span class="tech-tag">Python (Flask)</span>
-                            <span class="tech-tag">SQLAlchemy</span>
-                            <span class="tech-tag">PostgreSQL / SQLite</span>
-                            <span class="tech-tag">Bootstrap & Jinja2</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/Yuva1024/Recruitment_V2" class="project-link" target="_blank" rel="noopener noreferrer">View Code</a>
-                            
-                        </div>
-                    </div>
-                </div>
-                <div class="project-card" data-testid="project-card-2">
-                    <div class="project-image">
-
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">The Pattern-Detective Horror Game</h3>
-                        <p class="project-description">A story-driven detective horror game where players investigate crime scenes and uncover the trail of a serial killer. Blends atmospheric exploration, psychological tension, and evidence-based deduction.</p>
-                        <div class="project-tech">
-                            <span class="tech-tag">Unreal Engine</span>
-                            <span class="tech-tag">Blueprints</span>
-                            <span class="tech-tag">Game Design</span>
-                        </div>
-                        
-                    </div>
-                </div>
-                <div class="project-card" data-testid="project-card-3">
-                    <div class="project-image">
-
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">ShatterRoad-Post Apocalyptic Racing</h3>
-                        <p class="project-description">A high-octane racing game set in a collapsing world. Speed through shattered highways and unstable cities where the environment isn’t static—roads crumble, buildings fall, and landscapes shift dynamically as you race for survival.</p>
-                        <div class="project-tech">
-                            <span class="tech-tag">Unreal Engine</span>
-                            <span class="tech-tag">Physics</span>
-                            <span class="tech-tag">Blueprints</span>
-                        </div>
-                        
-                    </div>
-                </div>
-                <div class="project-card" data-testid="project-card-4">
-                    <div class="project-image">
-
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">AI Blog Automation Agent</h3>
-                        <p class="project-description">An automation tool that generates, formats, and delivers SEO-ready blog posts using AI. Streamlines content creation into blog packs or on-demand services.</p>
-                        <div class="project-tech">
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">AI APIs (Gemini)</span>
-                            <span class="tech-tag">Automation (Make)</span>
-                            <span class="tech-tag">PDF & Form Integration</span> 
-                        </div>
-                        <div class="project-links">
-            
-                            <a href="https://forms.gle/ZMCpaWjZqmzRzf4i9" class="project-link" target="_blank" rel="noopener noreferrer">Try Demo</a>
-                            <a href="GameAgents.pdf" class="project-link" download>Download Output</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-card" data-testid="project-card-5">
-                    <div class="project-image">
-
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">PC Building Recommendation Agent</h3>
-                        <p class="project-description">An AI-powered assistant that recommends the best PC parts based on user budget, needs, and preferences—helping anyone build their ideal setup with ease.</p>
-                        <div class="project-tech">
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">AI APIs (Gemini)</span>
-                            <span class="tech-tag">Automation (Make)</span>
-                            <span class="tech-tag">PDF & Form Integration</span> 
-                        </div>
-                        <div class="project-links">
-                            <a href="https://forms.gle/S1F9fAeSAbSNQjPX6" class="project-link" target="_blank" rel="noopener noreferrer">Try Builder</a>
-                            <a href="Yuvaraj.pdf" class="project-link" download>Download Output</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <!-- Small automations -->
+    <section class="earlier wrap" aria-labelledby="earlier-h">
+      <h2 id="earlier-h">Small AI automations</h2>
+      <div class="earlier-grid">
+        <article class="ex ex-text">
+          <h3>AI blog automation</h3>
+          <p>Fill in a Google Form and a Make.com webhook asks Gemini to write a blog post, then emails it to you.</p>
+          <p class="links"><a href="https://forms.gle/ZMCpaWjZqmzRzf4i9" target="_blank" rel="noopener">Try the form</a> <a href="GameAgents.pdf">Sample output (PDF)</a></p>
+        </article>
+        <article class="ex ex-text">
+          <h3>PC build advisor</h3>
+          <p>Tell it your budget and what you use a PC for, and Gemini suggests a parts list.</p>
+          <p class="links"><a href="https://forms.gle/S1F9fAeSAbSNQjPX6" target="_blank" rel="noopener">Try the form</a> <a href="Yuvaraj.pdf">Sample output (PDF)</a></p>
+        </article>
+      </div>
     </section>
 
-    <!-- Contact Section -->
-    <!-- Project Media Gallery Section -->
-    <section id="project-media" class="project-media-section">
-        <div class="section-container">
-            <h2 class="section-title">Project Media Gallery</h2>
-            <div class="media-gallery-grid">
-                <!-- Example Image -->
-                <div class="media-item" data-type="image" data-title="Detective Mystery Game" data-description="A story-driven mystery game with puzzles and engaging gameplay.">
-                    <div class="media-thumb">
-                        <img src="The Pattern_Title.png" alt="Project Screenshot" loading="lazy">
-                        <div class="media-overlay"></div>
-                    </div>
-                </div>
-                <div class="media-item" data-type="video" data-title="The Pattern Intro" data-description="Intro video of The Pattern-Detective Horror Game.">
-                    <div class="media-thumb video-thumb">
-                        <iframe src="https://drive.google.com/file/d/1sylbRkl1tYf7BYHjEKqhdJWOu3aULJ-6/preview" width="100%" height="200" allow="autoplay; encrypted-media" allowfullscreen style="border-radius: 0.5rem; border: none; background: #000;"></iframe>
-                        <div class="media-overlay">
-                            <span class="media-title"></span>
-                        </div>
-                    </div>
-                </div>
-                <div class="media-item" data-type="image">
-                    <div class="media-thumb">
-                        <img src="The_Shatter_road.png" alt="Project Screenshot" loading="lazy">
-                        <div class="media-overlay"></div>
-                    </div>
-                </div>
-                <div class="media-item" data-type="video" >
-                    <div class="media-thumb video-thumb">
-                        <iframe src="https://drive.google.com/file/d/1nPDXoEqdly2HtLdyZqApfPfEDt0apiVV/preview" width="100%" height="200" allow="autoplay; encrypted-media" allowfullscreen style="border-radius: 0.5rem; border: none; background: #000;"></iframe>
-                        <div class="media-overlay">
-                            
-                        </div>
-                    </div>
-                </div>
-                <!-- Example Video 
-                <div class="media-item" data-type="video" data-title="Motor-Storm Racing Game" data-description="Gameplay demo of a physics-based racing game.">
-                    <div class="media-thumb video-thumb">
-                        <video preload="metadata" muted>
-                            <source src="AI Blog Automation.mp4" type="video/mp4">
-                        </video>
-                        <div class="media-overlay">
-                            <span class="media-title">Motor-Storm Racing Game</span>
-                        </div>
-                    </div>
-                </div> -->
-                <!-- Add more images/videos as needed -->
-            </div>
-            <!-- Modal for Enlarged Media -->
-            <div id="media-modal" class="media-modal" style="display:none;">
-                <div class="media-modal-content">
-                    <span class="media-modal-close">&times;</span>
-                    <div class="media-modal-media"></div>
-                    <div class="media-modal-title"></div>
-                    <div class="media-modal-description"></div>
-                </div>
-            </div>
-            </div>
-        </div>
-    </section>
-    <!-- Contact Section -->
-    <section id="contact" class="contact-section">
-        <div class="section-container">
-            <h2 class="section-title" data-testid="contact-title">Get In Touch</h2>
-            <div class="contact-content">
-                <div class="contact-text" data-testid="contact-description">
-                    <p>Ready to collaborate on exciting projects? Let's connect and create something amazing together!</p>
-                </div>
-                <div class="contact-links">
-                    <a href="https://mail.google.com/mail/?view=cm&to=yuvaraj100424@gmail.com" class="contact-link" data-testid="contact-email" target="_blank" rel="noopener noreferrer">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
-                        </svg>
-                        yuvaraj100424@gmail.com
-                    </a>
-                    <a href="tel:+917448410867" class="contact-link" data-testid="contact-phone">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H5a2 2 0 01-2-2V5zm0 10a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H5a2 2 0 01-2-2v-2zm10-10a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V5zm0 10a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" />
-                        </svg>
-                        +91 7448410867
-                    </a>
-                    <a href="https://www.linkedin.com/in/yuvaraj-s-901237248/" class="contact-link"  target="_blank"  data-testid="contact-linkedin">
-                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
-                        </svg>
-                        Yuvaraj
-                    </a>
-                    <a href="https://github.com/Yuva1024" class="contact-link"  target="_blank" data-testid="contact-github">
-                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-                        </svg>
-                        Yuva1024
-                    </a>
-                </div>
-            </div>
-        </div>
+    <!-- Skills -->
+    <section class="skills wrap" id="skills" aria-labelledby="skills-h">
+      <h2 id="skills-h">Skills</h2>
+      <dl class="skill-list">
+        <div><dt>Languages</dt><dd>TypeScript, JavaScript, Python, C++, SQL, Java</dd></div>
+        <div><dt>Frontend</dt><dd>React, Next.js, Tailwind CSS, Three.js, HTML, CSS</dd></div>
+        <div><dt>Backend and data</dt><dd>Node.js, Express, Flask, REST APIs, PostgreSQL, MySQL, Prisma, Drizzle, SQLAlchemy, Supabase</dd></div>
+        <div><dt>Cloud and security</dt><dd>Cloudflare R2, Vercel, Netlify, Git, GitHub, JWT, role-based access, Zod, Helmet, rate limiting</dd></div>
+        <div><dt>AI and ML</dt><dd>scikit-learn, TensorFlow, TensorFlow Lite, Keras, LangChain, RAG, Gemini and OpenAI APIs</dd></div>
+        <div><dt>Games</dt><dd>Unreal Engine 5, C++ gameplay AI, Niagara, level design</dd></div>
+      </dl>
     </section>
 
-    <script src="script.js"></script>
+    <!-- Contact -->
+    <section class="contact" id="contact" aria-labelledby="contact-h">
+      <div class="wrap contact-grid">
+        <div>
+          <h2 id="contact-h">Let&rsquo;s talk</h2>
+          <p>I&rsquo;m looking for a software developer role. Email is the quickest way to reach me.</p>
+          <p class="edu">B.E. Computer Science and Engineering (AI &amp; ML), Saranathan College of Engineering, Trichy, 2026. CGPA 7.32.</p>
+        </div>
+        <ul class="contact-list">
+          <li><a href="mailto:yuvaraj100424@gmail.com">yuvaraj100424@gmail.com</a></li>
+          <li><a href="tel:+917448410867">+91 74484 10867</a></li>
+          <li><a href="https://linkedin.com/in/yuvarajs1024" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://github.com/Yuva1024" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://drive.google.com/file/d/1OmcBULAZeY0DbP1-8Fg4tzBTgpChyWsp/view?usp=sharing" target="_blank" rel="noopener">Resume</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot wrap">
+    <p>&copy; 2026 Yuvaraj S</p>
+  </footer>
+
 </body>
 </html>
